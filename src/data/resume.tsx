@@ -20,8 +20,8 @@ export const DATA = {
     "data-centric ML·evaluation·alignment을 연구하는 AI Research Engineer."
   ),
   summary: L(
-    "I'm open to any research topic — Neural Interfaces (BCI, neural decoding), Evaluation & Datasets, LLM, VLA, Agent, Commerce, and more. **I'm always happy to discuss interesting AI research collaborations!**",
-    "Neural Interfaces(BCI, neural decoding), Evaluation & Datasets, LLM, VLA, Agent, Commerce 등 어떤 연구 주제든 열려있습니다. **흥미로운 AI 연구 협업이라면 언제든 환영합니다!**"
+    "I'm open to any research topic — Neural Interfaces (BCI, neural decoding), Evaluation & Datasets, LLM, VLA, Agent, and more. **I'm always happy to discuss interesting AI research collaborations!**",
+    "Neural Interfaces(BCI, neural decoding), Evaluation & Datasets, LLM, VLA, Agent 등 어떤 연구 주제든 열려있습니다. **흥미로운 AI 연구 협업이라면 언제든 환영합니다!**"
   ),
   avatarUrl: "/profile.png",
 
