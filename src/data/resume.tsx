@@ -200,6 +200,23 @@ export const DATA = {
   publications: [
     {
       title: L(
+        "KoSTA: Korean Scene Text Anonymization Evaluation Benchmark",
+        "KoSTA: 한국 장면 텍스트 익명화 평가 벤치마크"
+      ),
+      authors: [
+        { name: "Myeongseok Oh", self: true },
+        { name: "Youngcheol Jung" },
+        { name: "Jongkyu Lee" },
+        { name: "Gwangyong Gim" },
+      ],
+      venue: L(
+        "Journal of Korea Multimedia Society",
+        "멀티미디어학회논문지"
+      ),
+      date: L("Oct 2026", "2026.10"),
+    },
+    {
+      title: L(
         "Subject-level inference for realistic text anonymization evaluation",
         "Subject-level inference for realistic text anonymization evaluation"
       ),
