@@ -273,8 +273,8 @@ export const DATA = {
         { name: "Eun-Tack Im" },
       ],
       venue: L(
-        "2022 IEEE/ACIS 7th International Conference on Big Data, Cloud Computing, and Data Science (BCD), pp. 22–26, IEEE",
-        "2022 IEEE/ACIS 7th International Conference on Big Data, Cloud Computing, and Data Science (BCD), pp. 22–26, IEEE"
+        "2022 IEEE/ACIS 7th International Conference on Big Data, Cloud Computing, and Data Science (BCD)",
+        "2022 IEEE/ACIS 7th International Conference on Big Data, Cloud Computing, and Data Science (BCD)"
       ),
       date: L("Aug 2022", "2022.08"),
     },
