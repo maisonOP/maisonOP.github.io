@@ -320,8 +320,8 @@ export const DATA = {
     {
       date: L("Dec 2026", "2026.12"),
       text: L(
-        "Successfully defended my Ph.D. dissertation at Soongsil University! Graduating in **February 2027**. 🎓",
-        "숭실대학교 박사 학위 논문 심사를 통과했습니다. **2027년 2월** 졸업합니다. 🎓"
+        "Defended my Ph.D. dissertation at Soongsil University. Graduating in **February 2027**. 🎓",
+        "숭실대학교 박사 학위 논문 심사 완료, **2027년 2월** 졸업 예정. 🎓"
       ),
     },
     {
