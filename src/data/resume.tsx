@@ -108,7 +108,7 @@ export const DATA = {
       ),
       logoUrl: "",
       start: L("Mar 2024", "2024.03"),
-      end: L("Present", "재학"),
+      end: L("Feb 2027 (Expected)", "2027.02 (예정)"),
     },
     {
       school: L("Soongsil University", "숭실대학교"),
@@ -317,6 +317,13 @@ export const DATA = {
   ],
 
   news: [
+    {
+      date: L("Dec 2026", "2026.12"),
+      text: L(
+        "Successfully defended my Ph.D. dissertation at Soongsil University! Graduating in **February 2027**. 🎓",
+        "숭실대학교 박사 학위 논문 심사를 통과했습니다. **2027년 2월** 졸업합니다. 🎓"
+      ),
+    },
     {
       date: L("Oct 2026", "2026.10"),
       text: L(
